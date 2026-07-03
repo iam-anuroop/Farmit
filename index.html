@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmer Creator — Grow Fresh. Live Green.</title>
+<meta name="description" content="Farmer Creator designs, installs and supports vertical gardens, terrace farms and balcony gardens at your doorstep — no plumbing or gardening knowledge required.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+<svg style="display:none" aria-hidden="true">
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C10 4 4 10 4 18v2h2c8 0 14-6 14-16V4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 18C6 12 12 6 18 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s7 7.5 7 12a7 7 0 1 1-14 0c0-4.5 7-12 7-12Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="i-tower" viewBox="0 0 24 24"><rect x="9.5" y="2" width="5" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9.5 7H6a1.5 1.5 0 0 0 0 3h1M14.5 13H18a1.5 1.5 0 0 1 0 3h-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 10h4l4 3v3h-8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16.5" cy="18" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2-2 2.6-2.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4V4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a1.5 1.5 0 0 1-1.6 1.5A17 17 0 0 1 4.5 4.6 1.5 1.5 0 0 1 6 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 6.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-7.2 7-12.5A7 7 0 0 0 5 9.5C5 14.8 12 22 12 22Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.4L3 21l4.7-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 8.7c-.3.9-.1 2 .8 3.4 1 1.5 2.3 2.5 3.9 3 .8.3 1.5.2 2-.3l.6-.7c.2-.2.1-.5-.1-.7l-1.3-1a.4.4 0 0 0-.5 0l-.5.4c-.3.2-.6.2-.9 0a5 5 0 0 1-1.9-1.9c-.2-.3-.2-.6 0-.9l.4-.5a.4.4 0 0 0 0-.5l-1-1.4c-.2-.3-.6-.3-.8 0Z" fill="currentColor"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="7" r="1" fill="currentColor"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 21v-7h2.5l.5-3H14V9c0-.9.3-1.5 1.7-1.5H17V5c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4v2.2H8v3h2.6V21H14Z" fill="currentColor"/></symbol>
+<symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 9.5l5 2.5-5 2.5z" fill="currentColor"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="7.7" cy="8.2" r="1.1" fill="currentColor"/><path d="M7.7 11v6M11.3 11v6M11.3 13.5c0-1.6 3.9-2.4 3.9.3v3.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6-4.4-4.2 6-.8L12 3.5Z" fill="currentColor"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg class="mark" viewBox="0 0 24 24"><use href="#i-tower" stroke="#33562F"/></svg>
+      <span>Farmer Creator<small>Grow Fresh. Live Green.</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="services.html">Services</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="blog.html">Knowledge Center</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+919876543210" class="btn btn--ghost btn--sm"><svg width="16" height="16"><use href="#i-phone"/></svg> Call</a>
+      <a href="book-installation.html" class="btn btn--sun btn--sm">Book Installation</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Doorstep Vertical Gardens</span>
+        <h1>Grow Fresh.<br>Live Green.</h1>
+        <p class="lede">You've watched enough videos of vertical gardens and terrace farms to know you want one. We handle the plumbing, irrigation, nutrients, and know-how — you just harvest.</p>
+        <div class="btn-row">
+          <a href="book-installation.html" class="btn btn--sun">Book a Free Site Visit <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+          <a href="services.html" class="btn btn--ghost">Explore Services</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num" data-count-to="450" data-suffix="+">0</span><span class="label">Gardens installed</span></div>
+          <div><span class="num" data-count-to="12">0</span><span class="label">Cities served</span></div>
+          <div><span class="num" data-count-to="98" data-suffix="%">0</span><span class="label">Client satisfaction</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <svg class="grow-tower" viewBox="0 0 320 640" xmlns="http://www.w3.org/2000/svg">
+          <rect class="pipe" x="135" y="16" width="50" height="600" rx="25"/>
+
+          <circle class="sun" cx="256" cy="56" r="20"/>
+          <g class="ray">
+            <path d="M256 20v-10M290 56h10M256 92v10M225 25l-7-7M287 25l7-7M225 87l-7 7"/>
+          </g>
+
+          <circle class="drip" cx="160" cy="120" r="3.5" style="animation-delay:.2s"/>
+          <circle class="drip" cx="160" cy="300" r="3.5" style="animation-delay:1s"/>
+          <circle class="drip" cx="160" cy="480" r="3.5" style="animation-delay:1.8s"/>
+
+          <!-- Pocket 1 (left) -->
+          <g data-pocket="1">
+            <path class="pocket" d="M135,90 h-30 q-12,0 -12,12 v16 q0,12 12,12 h30 Z"/>
+            <g class="plant">
+              <path class="stem" d="M118,100 q-3,-20 5,-32"/>
+              <path class="leaf" d="M112,72 q-16,-4 -22,10 q12,10 22,-10 Z"/>
+              <path class="leaf leaf--light" d="M126,66 q12,-10 24,-2 q-6,14 -24,2 Z"/>
+            </g>
+          </g>
+
+          <!-- Pocket 2 (right) -->
+          <g data-pocket="2">
+            <path class="pocket" d="M185,180 h30 q12,0 12,12 v16 q0,12 -12,12 h-30 Z"/>
+            <g class="plant">
+              <path class="stem" d="M202,190 q3,-20 -5,-32"/>
+              <path class="leaf" d="M208,162 q16,-4 22,10 q-12,10 -22,-10 Z"/>
+              <path class="leaf leaf--light" d="M194,156 q-12,-10 -24,-2 q6,14 24,2 Z"/>
+            </g>
+          </g>
+
+          <!-- Pocket 3 (left) -->
+          <g data-pocket="3">
+            <path class="pocket" d="M135,270 h-30 q-12,0 -12,12 v16 q0,12 12,12 h30 Z"/>
+            <g class="plant">
+              <path class="stem" d="M118,280 q-3,-20 5,-32"/>
+              <path class="leaf" d="M112,252 q-16,-4 -22,10 q12,10 22,-10 Z"/>
+              <path class="leaf leaf--light" d="M126,246 q12,-10 24,-2 q-6,14 -24,2 Z"/>
+            </g>
+          </g>
+
+          <!-- Pocket 4 (right) -->
+          <g data-pocket="4">
+            <path class="pocket" d="M185,360 h30 q12,0 12,12 v16 q0,12 -12,12 h-30 Z"/>
+            <g class="plant">
+              <path class="stem" d="M202,370 q3,-20 -5,-32"/>
+              <path class="leaf" d="M208,342 q16,-4 22,10 q-12,10 -22,-10 Z"/>
+              <path class="leaf leaf--light" d="M194,336 q-12,-10 -24,-2 q6,14 24,2 Z"/>
+            </g>
+          </g>
+
+          <!-- Pocket 5 (left) -->
+          <g data-pocket="5">
+            <path class="pocket" d="M135,450 h-30 q-12,0 -12,12 v16 q0,12 12,12 h30 Z"/>
+            <g class="plant">
+              <path class="stem" d="M118,460 q-3,-20 5,-32"/>
+              <path class="leaf" d="M112,432 q-16,-4 -22,10 q12,10 22,-10 Z"/>
+              <path class="leaf leaf--light" d="M126,426 q12,-10 24,-2 q-6,14 -24,2 Z"/>
+            </g>
+          </g>
+
+          <!-- Pocket 6 (right) -->
+          <g data-pocket="6">
+            <path class="pocket" d="M185,540 h30 q12,0 12,12 v16 q0,12 -12,12 h-30 Z"/>
+            <g class="plant">
+              <path class="stem" d="M202,550 q3,-20 -5,-32"/>
+              <path class="leaf" d="M208,522 q16,-4 22,10 q-12,10 -22,-10 Z"/>
+              <path class="leaf leaf--light" d="M194,516 q-12,-10 -24,-2 q6,14 24,2 Z"/>
+            </g>
+          </g>
+        </svg>
+
+        <div class="floating-badge badge-1"><svg><use href="#i-shield"/></svg> 1-Year Support</div>
+        <div class="floating-badge badge-2"><svg><use href="#i-truck"/></svg> Doorstep Service</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEM ============ -->
+  <section class="section section--panel">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">The Gap We Noticed</span>
+        <h2>You've felt the pull. Then life happens.</h2>
+        <p>Millions watch vertical gardens, hydroponics and terrace farms every day and think "I should build one at home." A few scrolls later, the idea disappears — not because people don't want it, but because of what stands in the way.</p>
+      </div>
+      <div class="grid grid-3 reveal-stagger">
+        <div class="card reveal" style="--i:0"><div class="icon-badge"><svg><use href="#i-leaf"/></svg></div><h4>No knowledge</h4><p>Irrigation, nutrients and growing methods feel like a full-time subject to learn.</p></div>
+        <div class="card reveal" style="--i:1"><div class="icon-badge"><svg><use href="#i-clock"/></svg></div><h4>No time</h4><p>Research, sourcing and trial-and-error take weekends most people don't have.</p></div>
+        <div class="card reveal" style="--i:2"><div class="icon-badge"><svg><use href="#i-drop"/></svg></div><h4>Too confusing</h4><p>PVC fabrication, pumps and automation aren't exactly beginner-friendly.</p></div>
+        <div class="card reveal" style="--i:3"><div class="icon-badge"><svg><use href="#i-wrench"/></svg></div><h4>Too many products</h4><p>Every video recommends a different kit, nutrient brand or setup.</p></div>
+        <div class="card reveal" style="--i:4"><div class="icon-badge"><svg><use href="#i-shield"/></svg></div><h4>Fear of failure</h4><p>Nobody wants to spend money on plants that quietly die in three weeks.</p></div>
+        <div class="card reveal" style="--i:5"><div class="icon-badge"><svg><use href="#i-chat"/></svg></div><h4>No proper guidance</h4><p>Comment sections aren't a substitute for someone standing in your balcony.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOLUTION ============ -->
+  <section class="section">
+    <div class="container hero-grid" style="align-items:flex-start;">
+      <div class="reveal">
+        <span class="eyebrow">Our Solution</span>
+        <h2>We handle everything between your idea and your first harvest.</h2>
+        <p class="lede" style="margin-top:1rem;">Think of it like installing a washing machine — someone visits, sets it up properly, shows you how it works, and stays reachable if anything needs attention.</p>
+        <div class="btn-row" style="margin-top:2rem;">
+          <a href="book-installation.html" class="btn btn--sun">Start Your Garden</a>
+        </div>
+      </div>
+      <ul class="grid grid-2 reveal-stagger" style="gap:0.9rem;">
+        <li class="reveal" style="--i:0; display:flex; gap:.7rem; align-items:flex-start;"><svg width="20" height="20" style="color:var(--moss); flex-shrink:0; margin-top:.15rem;"><use href="#i-check"/></svg> Complete setup &amp; design</li>
+        <li class="reveal" style="--i:1; display:flex; gap:.7rem; align-items:flex-start;"><svg width="20" height="20" style="color:var(--moss); flex-shrink:0; margin-top:.15rem;"><use href="#i-check"/></svg> Vertical garden installation</li>
+        <li class="reveal" style="--i:2; display:flex; gap:.7rem; align-items:flex-start;"><svg width="20" height="20" style="color:var(--moss); flex-shrink:0; margin-top:.15rem;"><use href="#i-check"/></svg> Irrigation &amp; pump installation</li>
+        <li class="reveal" style="--i:3; display:flex; gap:.7rem; align-items:flex-start;"><svg width="20" height="20" style="color:var(--moss); flex-shrink:0; margin-top:.15rem;"><use href="#i-check"/></svg> Automation &amp; timers</li>
+        <li class="reveal" style="--i:4; display:flex; gap:.7rem; align-items:flex-start;"><svg width="20" height="20" style="color:var(--moss); flex-shrink:0; margin-top:.15rem;"><use href="#i-check"/></svg> Nutrient guidance</li>
+        <li class="reveal" style="--i:5; display:flex; gap:.7rem; align-items:flex-start;"><svg width="20" height="20" style="color:var(--moss); flex-shrink:0; margin-top:.15rem;"><use href="#i-check"/></svg> Seeds &amp; seed beds</li>
+        <li class="reveal" style="--i:6; display:flex; gap:.7rem; align-items:flex-start;"><svg width="20" height="20" style="color:var(--moss); flex-shrink:0; margin-top:.15rem;"><use href="#i-check"/></svg> Ongoing maintenance</li>
+        <li class="reveal" style="--i:7; display:flex; gap:.7rem; align-items:flex-start;"><svg width="20" height="20" style="color:var(--moss); flex-shrink:0; margin-top:.15rem;"><use href="#i-check"/></svg> After-sales support</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ BENEFITS ============ -->
+  <section class="section section--panel">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow" style="justify-content:center;">Why Grow At Home</span>
+        <h2>Benefits that go beyond the harvest</h2>
+      </div>
+      <div class="grid grid-4 reveal-stagger">
+        <div class="card reveal" style="--i:0"><div class="icon-badge"><svg><use href="#i-leaf"/></svg></div><h4>Fresh vegetables</h4><p>Pick what you need, minutes before cooking.</p></div>
+        <div class="card reveal" style="--i:1"><div class="icon-badge"><svg><use href="#i-shield"/></svg></div><h4>Healthy lifestyle</h4><p>Grown with far fewer pesticides when managed properly.</p></div>
+        <div class="card reveal" style="--i:2"><div class="icon-badge"><svg><use href="#i-tower"/></svg></div><h4>Space saving</h4><p>Vertical systems fit balconies, walls and small terraces.</p></div>
+        <div class="card reveal" style="--i:3"><div class="icon-badge"><svg><use href="#i-sun"/></svg></div><h4>Beautiful home</h4><p>A living wall of greenery, not a cluttered corner of pots.</p></div>
+        <div class="card reveal" style="--i:4"><div class="icon-badge"><svg><use href="#i-star"/></svg></div><h4>Educational for kids</h4><p>Children see exactly where food actually comes from.</p></div>
+        <div class="card reveal" style="--i:5"><div class="icon-badge"><svg><use href="#i-drop"/></svg></div><h4>Eco friendly</h4><p>Lower food miles, less packaging, better water use.</p></div>
+        <div class="card reveal" style="--i:6"><div class="icon-badge"><svg><use href="#i-chat"/></svg></div><h4>Stress relief</h4><p>A few quiet minutes tending plants, every day.</p></div>
+        <div class="card reveal" style="--i:7"><div class="icon-badge"><svg><use href="#i-check"/></svg></div><h4>Saves money</h4><p>Lower vegetable bills as your garden matures.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why Choose Farmer Creator</span>
+        <h2>Built to be maintained, not just installed</h2>
+      </div>
+      <div class="grid grid-4 reveal-stagger">
+        <div class="card reveal" style="--i:0"><div class="icon-badge"><svg><use href="#i-shield"/></svg></div><h4>Professional installation</h4><p>Trained technicians, not a one-time contractor.</p></div>
+        <div class="card reveal" style="--i:1"><div class="icon-badge"><svg><use href="#i-tower"/></svg></div><h4>Custom design</h4><p>Built for your actual space and sunlight, not a generic kit.</p></div>
+        <div class="card reveal" style="--i:2"><div class="icon-badge"><svg><use href="#i-drop"/></svg></div><h4>Affordable options</h4><p>Manual, motor-based and automated tiers to fit any budget.</p></div>
+        <div class="card reveal" style="--i:3"><div class="icon-badge"><svg><use href="#i-chat"/></svg></div><h4>Support after install</h4><p>We stay reachable long after your first harvest.</p></div>
+        <div class="card reveal" style="--i:4"><div class="icon-badge"><svg><use href="#i-wrench"/></svg></div><h4>Easy maintenance</h4><p>Simple routines you can actually keep up with.</p></div>
+        <div class="card reveal" style="--i:5"><div class="icon-badge"><svg><use href="#i-check"/></svg></div><h4>Quality materials</h4><p>Food-grade PVC, reliable pumps, and proper fittings.</p></div>
+        <div class="card reveal" style="--i:6"><div class="icon-badge"><svg><use href="#i-arrow"/></svg></div><h4>Future upgrades</h4><p>Add automation or expand the system whenever you're ready.</p></div>
+        <div class="card reveal" style="--i:7"><div class="icon-badge"><svg><use href="#i-truck"/></svg></div><h4>Doorstep service</h4><p>Everything happens at your home, start to finish.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section section--forest">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow" style="justify-content:center;">How It Works</span>
+        <h2>Eight steps, one point of contact</h2>
+        <p>The same sequence for every project, from a single balcony rack to a full terrace system.</p>
+      </div>
+      <div class="process reveal-stagger">
+        <div class="process-step reveal" style="--i:0"><h4>Contact us</h4><p>Reach out by call, WhatsApp, or the enquiry form.</p></div>
+        <div class="process-step reveal" style="--i:1"><h4>Site visit</h4><p>We visit and assess your light, space and water access.</p></div>
+        <div class="process-step reveal" style="--i:2"><h4>Discussion</h4><p>We walk through what to grow and which system fits.</p></div>
+        <div class="process-step reveal" style="--i:3"><h4>Quotation</h4><p>A clear, itemised quote — no hidden costs.</p></div>
+        <div class="process-step reveal" style="--i:4"><h4>Installation</h4><p>Our technicians build and fit the full system on-site.</p></div>
+        <div class="process-step reveal" style="--i:5"><h4>Testing</h4><p>Irrigation, pumps and automation are checked end-to-end.</p></div>
+        <div class="process-step reveal" style="--i:6"><h4>Training</h4><p>We show you exactly how to feed and maintain it.</p></div>
+        <div class="process-step reveal" style="--i:7"><h4>Customer support</h4><p>We stay on call for questions long after installation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES PREVIEW ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Services</span>
+        <h2>A system for every kind of space</h2>
+      </div>
+      <div class="grid grid-3 reveal-stagger">
+        <a class="card reveal" style="--i:0" href="services.html#vertical-garden"><div class="icon-badge"><svg><use href="#i-tower"/></svg></div><h4>Vertical Garden Installation</h4><p>Complete wall or rack systems for any outdoor space.</p></a>
+        <a class="card reveal" style="--i:1" href="services.html#balcony-terrace"><div class="icon-badge"><svg><use href="#i-sun"/></svg></div><h4>Balcony &amp; Terrace Gardens</h4><p>Purpose-built layouts that make the most of tight spaces.</p></a>
+        <a class="card reveal" style="--i:2" href="services.html#automation"><div class="icon-badge"><svg><use href="#i-drop"/></svg></div><h4>Automatic Irrigation</h4><p>Timer and sensor-based watering that runs itself.</p></a>
+        <a class="card reveal" style="--i:3" href="services.html#maintenance"><div class="icon-badge"><svg><use href="#i-wrench"/></svg></div><h4>Maintenance &amp; AMC</h4><p>Scheduled visits, nutrient refills and plant health checks.</p></a>
+        <a class="card reveal" style="--i:4" href="services.html#consultation"><div class="icon-badge"><svg><use href="#i-chat"/></svg></div><h4>Garden Consultation</h4><p>Not ready to install? Start with expert advice first.</p></a>
+        <a class="card reveal" style="--i:5" href="services.html#commercial"><div class="icon-badge"><svg><use href="#i-shield"/></svg></div><h4>Commercial Installations</h4><p>Schools, restaurants and offices, at any scale.</p></a>
+      </div>
+      <div class="btn-row" style="margin-top:2.5rem; justify-content:center;">
+        <a href="services.html" class="btn btn--ghost">View All Services <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATISTICS ============ -->
+  <section class="section section--panel">
+    <div class="container grid grid-4 reveal-stagger">
+      <div class="reveal" style="--i:0; text-align:center;"><span class="num" style="font-family:var(--font-display); font-size:var(--step-4); color:var(--moss); display:block;" data-count-to="6" data-suffix="+ yrs">0</span><span class="label" style="color:var(--ink-soft);">Field experience</span></div>
+      <div class="reveal" style="--i:1; text-align:center;"><span class="num" style="font-family:var(--font-display); font-size:var(--step-4); color:var(--moss); display:block;" data-count-to="1200" data-suffix="kg">0</span><span class="label" style="color:var(--ink-soft);">Harvested monthly, across clients</span></div>
+      <div class="reveal" style="--i:2; text-align:center;"><span class="num" style="font-family:var(--font-display); font-size:var(--step-4); color:var(--moss); display:block;" data-count-to="70" data-suffix="%">0</span><span class="label" style="color:var(--ink-soft);">Water saved vs. manual watering</span></div>
+      <div class="reveal" style="--i:3; text-align:center;"><span class="num" style="font-family:var(--font-display); font-size:var(--step-4); color:var(--moss); display:block;" data-count-to="30" data-suffix="+">0</span><span class="label" style="color:var(--ink-soft);">Trained technicians</span></div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal" style="display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:1rem; max-width:none;">
+        <div>
+          <span class="eyebrow">Customer Stories</span>
+          <h2>Real balconies, real harvests</h2>
+        </div>
+        <div class="btn-row" data-track>
+          <button class="btn btn--ghost btn--sm" data-prev aria-label="Previous"><svg style="transform:rotate(180deg);" width="16" height="16"><use href="#i-arrow"/></svg></button>
+          <button class="btn btn--ghost btn--sm" data-next aria-label="Next"><svg width="16" height="16"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+      <div class="t-track" data-track>
+        <div class="t-card reveal"><div class="stars"><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg></div><p class="quote">"I'd watched a hundred YouTube videos and never started. Farmer Creator visited, built the whole thing in a day, and I harvested my first spinach two weeks later."</p><div class="who"><div class="t-avatar">A</div><div><strong>Ananya R.</strong><span>Apartment, Chennai</span></div></div></div>
+        <div class="t-card reveal"><div class="stars"><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg></div><p class="quote">"The automatic irrigation is the reason it actually survived our travel schedule. Zero plants lost in eight months."</p><div class="who"><div class="t-avatar">K</div><div><strong>Karthik M.</strong><span>Villa, Bengaluru</span></div></div></div>
+        <div class="t-card reveal"><div class="stars"><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg></div><p class="quote">"My kids check the tower every morning before school. It's become the most-used part of our terrace."</p><div class="who"><div class="t-avatar">P</div><div><strong>Priya S.</strong><span>Independent house, Coimbatore</span></div></div></div>
+        <div class="t-card reveal"><div class="stars"><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg></div><p class="quote">"Quotation matched the final bill exactly. No surprise add-ons, which is rare for home renovation work."</p><div class="who"><div class="t-avatar">R</div><div><strong>Rahul D.</strong><span>Apartment, Hyderabad</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY PREVIEW ============ -->
+  <section class="section section--panel">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Installation Gallery</span>
+        <h2>A look at what we've built</h2>
+      </div>
+      <div class="grid grid-4 reveal-stagger">
+        <div class="card reveal" style="--i:0; padding:0; overflow:hidden;">
+          <div style="aspect-ratio:4/5; background:linear-gradient(160deg,var(--sprout),var(--moss)); display:flex; align-items:center; justify-content:center;"><svg width="46" height="46" style="color:var(--white); opacity:.85;"><use href="#i-tower"/></svg></div>
+          <div style="padding:1rem;"><strong style="font-size:var(--step--1);">Terrace Garden</strong><br><span style="color:var(--ink-soft); font-size:0.8rem;">Chennai</span></div>
+        </div>
+        <div class="card reveal" style="--i:1; padding:0; overflow:hidden;">
+          <div style="aspect-ratio:4/5; background:linear-gradient(160deg,var(--sun),var(--sun-deep)); display:flex; align-items:center; justify-content:center;"><svg width="46" height="46" style="color:var(--white); opacity:.9;"><use href="#i-sun"/></svg></div>
+          <div style="padding:1rem;"><strong style="font-size:var(--step--1);">Balcony Garden</strong><br><span style="color:var(--ink-soft); font-size:0.8rem;">Bengaluru</span></div>
+        </div>
+        <div class="card reveal" style="--i:2; padding:0; overflow:hidden;">
+          <div style="aspect-ratio:4/5; background:linear-gradient(160deg,var(--water),var(--forest)); display:flex; align-items:center; justify-content:center;"><svg width="46" height="46" style="color:var(--white); opacity:.9;"><use href="#i-drop"/></svg></div>
+          <div style="padding:1rem;"><strong style="font-size:var(--step--1);">Automated Wall Garden</strong><br><span style="color:var(--ink-soft); font-size:0.8rem;">Hyderabad</span></div>
+        </div>
+        <div class="card reveal" style="--i:3; padding:0; overflow:hidden;">
+          <div style="aspect-ratio:4/5; background:linear-gradient(160deg,var(--leaf),var(--forest)); display:flex; align-items:center; justify-content:center;"><svg width="46" height="46" style="color:var(--white); opacity:.9;"><use href="#i-leaf"/></svg></div>
+          <div style="padding:1rem;"><strong style="font-size:var(--step--1);">School Project</strong><br><span style="color:var(--ink-soft); font-size:0.8rem;">Coimbatore</span></div>
+        </div>
+      </div>
+      <div class="btn-row" style="margin-top:2.5rem; justify-content:center;">
+        <a href="gallery.html" class="btn btn--ghost">View Full Gallery <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCTS PREVIEW ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Shop</span>
+        <h2>Everything to grow, in one place</h2>
+      </div>
+      <div class="grid grid-4 reveal-stagger">
+        <a class="card reveal" style="--i:0" href="products.html#seeds"><div class="icon-badge"><svg><use href="#i-leaf"/></svg></div><h4>Vegetable &amp; Herb Seeds</h4><p style="margin-bottom:.75rem;">Curated for balcony and terrace conditions.</p><span class="tag">From ₹49</span></a>
+        <a class="card reveal" style="--i:1" href="products.html#kits"><div class="icon-badge"><svg><use href="#i-tower"/></svg></div><h4>PVC Tower Kits</h4><p style="margin-bottom:.75rem;">DIY-friendly modules for small spaces.</p><span class="tag">From ₹3,499</span></a>
+        <a class="card reveal" style="--i:2" href="products.html#nutrients"><div class="icon-badge"><svg><use href="#i-drop"/></svg></div><h4>Organic Nutrients</h4><p style="margin-bottom:.75rem;">Liquid and micronutrient formulas.</p><span class="tag">From ₹199</span></a>
+        <a class="card reveal" style="--i:3" href="products.html#tools"><div class="icon-badge"><svg><use href="#i-wrench"/></svg></div><h4>Garden Tools</h4><p style="margin-bottom:.75rem;">Pruners, gloves and maintenance kits.</p><span class="tag">From ₹149</span></a>
+      </div>
+      <div class="btn-row" style="margin-top:2.5rem; justify-content:center;">
+        <a href="products.html" class="btn btn--ghost">Visit Shop <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section--panel" id="faq">
+    <div class="container" style="max-width:840px; margin-inline:auto;">
+      <div class="section-head center reveal">
+        <span class="eyebrow" style="justify-content:center;">FAQ</span>
+        <h2>Questions people ask before booking</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item is-open">
+          <button class="faq-q">How much space is required?<span class="plus"></span></button>
+          <div class="faq-a" style="max-height:200px;"><p>A vertical system can start from as little as 3x2 feet of balcony wall. We size the design to whatever space you actually have.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can it be installed in apartments?<span class="plus"></span></button>
+          <div class="faq-a"><p>Yes — balconies, grilles and small terraces are some of our most common installations.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can children use it?<span class="plus"></span></button>
+          <div class="faq-a"><p>Yes. We design child-friendly setups and show families how to safely water and harvest together.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How much sunlight is needed?<span class="plus"></span></button>
+          <div class="faq-a"><p>Most vegetables prefer 4–6 hours of direct sun. During the site visit we assess your light and recommend suitable plants.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How often should nutrients be added?<span class="plus"></span></button>
+          <div class="faq-a"><p>This depends on the system and crop, typically every 1–2 weeks. Your training session covers the exact schedule.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What vegetables can grow?<span class="plus"></span></button>
+          <div class="faq-a"><p>Leafy greens, herbs, tomatoes, chillies, beans and more, depending on your sunlight and system type.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you provide maintenance?<span class="plus"></span></button>
+          <div class="faq-a"><p>Yes, through one-time visits or an Annual Maintenance Contract — see our Services page for details.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What if plants die?<span class="plus"></span></button>
+          <div class="faq-a"><p>We diagnose the cause during a support visit and replace affected plants under the terms of your plan.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you provide warranty?<span class="plus"></span></button>
+          <div class="faq-a"><p>Structural components and pumps are covered — see our Warranty Policy for full terms.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can the system be upgraded later?<span class="plus"></span></button>
+          <div class="faq-a"><p>Yes. Manual systems can be upgraded to motor-based or fully automated setups at any time.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How much electricity is required?<span class="plus"></span></button>
+          <div class="faq-a"><p>Automated systems use a small pump and timer, comparable to a household aquarium pump.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can I shift the setup?<span class="plus"></span></button>
+          <div class="faq-a"><p>Modular systems can be relocated. Let us know in advance so we can plan a safe transfer.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can I grow throughout the year?<span class="plus"></span></button>
+          <div class="faq-a"><p>Yes, with seasonal crop rotation. We guide you on what to plant each season.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BLOG PREVIEW ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Knowledge Center</span>
+        <h2>Latest from the blog</h2>
+      </div>
+      <div class="grid grid-3 reveal-stagger">
+        <a class="card reveal" style="--i:0" href="blog.html"><span class="tag">Beginner Guide</span><h4 style="margin-top:.9rem;">5 vegetables that thrive on a shaded balcony</h4><p style="margin-top:.5rem;">Not every space gets six hours of sun — here's what still grows well.</p></a>
+        <a class="card reveal" style="--i:1" href="blog.html"><span class="tag tag--sun">Water Saving</span><h4 style="margin-top:.9rem;">How much water a vertical tower actually uses</h4><p style="margin-top:.5rem;">A practical breakdown compared to traditional pot watering.</p></a>
+        <a class="card reveal" style="--i:2" href="blog.html"><span class="tag" style="background:rgba(62,124,177,0.14); color:var(--water);">Troubleshooting</span><h4 style="margin-top:.9rem;">Yellowing leaves? Here's what to check first</h4><p style="margin-top:.5rem;">The three most common causes, in the order to check them.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER / CONTACT CTA ============ -->
+  <section class="section section--forest">
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:2.5rem; flex-wrap:wrap;">
+      <div class="reveal" style="max-width:520px;">
+        <span class="eyebrow">Stay In The Loop</span>
+        <h2 style="margin-top:.6rem;">Growing tips, seasonal picks, and new installs — monthly.</h2>
+      </div>
+      <form class="reveal" data-fake-submit style="max-width:420px; width:100%;">
+        <div class="newsletter-row">
+          <input type="email" placeholder="you@email.com" required aria-label="Email address">
+          <button type="submit" class="btn btn--sun">Subscribe</button>
+        </div>
+        <p class="form-success" style="margin-top:1rem; background:rgba(255,255,255,0.08); border-color:var(--sprout); color:var(--sprout);">You're on the list — welcome aboard.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT STRIP ============ -->
+  <section class="section--tight section">
+    <div class="container grid grid-3">
+      <a href="tel:+919876543210" class="card reveal" style="--i:0; display:flex; align-items:center; gap:1rem;"><div class="icon-badge" style="margin:0;"><svg><use href="#i-phone"/></svg></div><div><strong style="font-size:var(--step--1);">Call us</strong><br><span style="color:var(--ink-soft); font-size:0.85rem;">+91 98765 43210</span></div></a>
+      <a href="https://wa.me/919876543210" class="card reveal" style="--i:1; display:flex; align-items:center; gap:1rem;"><div class="icon-badge" style="margin:0;"><svg><use href="#i-whatsapp"/></svg></div><div><strong style="font-size:var(--step--1);">WhatsApp</strong><br><span style="color:var(--ink-soft); font-size:0.85rem;">Chat with our team</span></div></a>
+      <a href="mailto:hello@farmercreator.com" class="card reveal" style="--i:2; display:flex; align-items:center; gap:1rem;"><div class="icon-badge" style="margin:0;"><svg><use href="#i-mail"/></svg></div><div><strong style="font-size:var(--step--1);">Email</strong><br><span style="color:var(--ink-soft); font-size:0.85rem;">hello@farmercreator.com</span></div></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="brand" style="color:var(--white);">
+        <svg class="mark" viewBox="0 0 24 24"><use href="#i-tower" stroke="#9BC167"/></svg>
+        <span>Farmer Creator<small style="color:var(--sprout);">Grow Fresh. Live Green.</small></span>
+      </a>
+      <p>Turning "I should build one at home" into a real, thriving vertical garden — installed and supported end to end.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg><use href="#i-facebook"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg><use href="#i-youtube"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
+        <a href="#" aria-label="X"><svg><use href="#i-x"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Knowledge Center</a></li>
+        <li><a href="partner.html">Partner With Us</a></li>
+        <li><a href="careers.html">Careers</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Services</h5>
+      <ul>
+        <li><a href="services.html#vertical-garden">Vertical Gardens</a></li>
+        <li><a href="services.html#automation">Automation</a></li>
+        <li><a href="services.html#maintenance">Maintenance &amp; AMC</a></li>
+        <li><a href="services.html#commercial">Commercial</a></li>
+        <li><a href="products.html">Shop</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Support</h5>
+      <ul>
+        <li><a href="support.html">Installation Support</a></li>
+        <li><a href="support.html#warranty">Warranty Claims</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="book-installation.html">Book Installation</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Newsletter</h5>
+      <p style="font-size:var(--step--1); color:#AEC29C;">Tips and new installs, once a month.</p>
+      <form class="newsletter-row" data-fake-submit style="max-width:none;">
+        <input type="email" placeholder="Email address" required aria-label="Email">
+        <button type="submit" class="btn btn--sm btn--sun">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> Farmer Creator. All rights reserved.</span>
+    <span>
+      <a href="legal.html#privacy">Privacy</a>
+      <a href="legal.html#terms">Terms</a>
+      <a href="legal.html#refund">Refunds</a>
+    </span>
+  </div>
+</footer>
+
+<button class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

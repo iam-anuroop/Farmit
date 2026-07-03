@@ -1,0 +1,54 @@
+/* =========================================================
+   FARMER CREATOR — DESIGN TOKENS
+   Palette drawn from the growing stack itself: soil, stem,
+   new leaf, morning sun and irrigation water. Nothing here
+   is a generic "eco" green — it's tuned to look correct
+   next to a real PVC vertical-garden tower.
+   ========================================================= */
+
+:root{
+  /* ---- Core palette ---- */
+  --soil:        #2A2118;   /* deep growing-medium brown-black, used sparingly */
+  --forest:      #1E3323;   /* primary ink / dark surfaces */
+  --moss:        #33562F;   /* primary brand green */
+  --leaf:        #5C8B44;   /* mid, active green */
+  --sprout:      #9BC167;   /* light, fresh green — highlights only */
+  --sun:         #E8A93C;   /* ochre sunlight accent — CTAs */
+  --sun-deep:    #C9852A;   /* pressed/hover state of sun */
+  --water:       #3E7CB1;   /* irrigation blue — used sparingly */
+  --paper:       #F4F7EE;   /* main background, faint green-white */
+  --paper-dim:   #EAF0DE;   /* recessed panel background */
+  --paper-deep:  #DFE8CE;   /* deeper panel / hairlines */
+  --ink:         #1B2A1C;   /* body text */
+  --ink-soft:    #48594A;   /* secondary text */
+  --line:        #D3DEC1;   /* hairline borders */
+  --white:       #FFFFFF;
+
+  /* ---- Type ---- */
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-body:    "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono:    "Space Mono", "SFMono-Regular", Menlo, monospace;
+
+  /* ---- Scale ---- */
+  --step--1: clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem);
+  --step-0:  clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --step-1:  clamp(1.2rem, 1.13rem + 0.35vw, 1.375rem);
+  --step-2:  clamp(1.5rem, 1.35rem + 0.6vw, 1.875rem);
+  --step-3:  clamp(1.9rem, 1.65rem + 1vw, 2.5rem);
+  --step-4:  clamp(2.5rem, 2.05rem + 1.8vw, 3.75rem);
+  --step-5:  clamp(3.2rem, 2.5rem + 2.8vw, 5rem);
+
+  /* ---- Layout ---- */
+  --container: 1180px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 28px;
+  --shadow-soft: 0 20px 40px -24px rgba(30, 51, 35, 0.35);
+  --shadow-lift: 0 30px 60px -20px rgba(30, 51, 35, 0.45);
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+@media (prefers-color-scheme: dark){
+  :root{ /* site is intentionally single-theme; reserved for future use */ }
+}

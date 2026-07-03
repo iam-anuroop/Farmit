@@ -1,0 +1,137 @@
+/* =========================================================
+   BASE / RESET
+   ========================================================= */
+*, *::before, *::after{ box-sizing: border-box; }
+html{
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior: auto; }
+  *, *::before, *::after{
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body{
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img, svg{ display: block; max-width: 100%; }
+
+a{ color: inherit; text-decoration: none; }
+
+ul, ol{ margin: 0; padding: 0; list-style: none; }
+h1,h2,h3,h4,p,figure{ margin: 0; }
+
+h1,h2,h3,h4{
+  font-family: var(--font-display);
+  color: var(--forest);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.08;
+}
+
+button, input, textarea, select{
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+button{ cursor: pointer; }
+
+:focus-visible{
+  outline: 2.5px solid var(--sun-deep);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.container{
+  width: min(100% - (var(--gutter) * 2), var(--container));
+  margin-inline: auto;
+}
+
+.eyebrow{
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--leaf);
+  font-weight: 700;
+}
+.eyebrow::before{
+  content: "";
+  width: 22px;
+  height: 1.5px;
+  background: currentColor;
+  display: inline-block;
+}
+
+section{ position: relative; }
+
+.section{
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+}
+.section--tight{ padding-block: clamp(2.5rem, 5vw, 4rem); }
+.section--panel{ background: var(--paper-dim); }
+.section--forest{ background: var(--forest); color: #E7EFDD; }
+.section--forest h1, .section--forest h2, .section--forest h3{ color: var(--white); }
+.section--forest .eyebrow{ color: var(--sprout); }
+
+.section-head{
+  max-width: 640px;
+  margin-bottom: clamp(2rem, 5vw, 3.25rem);
+}
+.section-head.center{ margin-inline: auto; text-align: center; }
+.section-head p{ color: var(--ink-soft); margin-top: 0.9rem; font-size: var(--step-1); }
+.section--forest .section-head p{ color: #C7D6BA; }
+
+.eyebrow + h2, .eyebrow + h3{ margin-top: 0.6rem; }
+
+/* Reveal-on-scroll utility (JS toggles .is-visible) */
+.reveal{
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+.reveal.is-visible{ opacity: 1; transform: translateY(0); }
+.reveal-stagger > *{ transition-delay: calc(var(--i, 0) * 90ms); }
+
+::selection{ background: var(--sun); color: var(--forest); }
+
+/* =========================================================
+   CUSTOM CURSOR — a pointed leaf, hotspot at the sharp tip
+   Falls back to the normal arrow/pointer if it fails to load.
+   Kept off text inputs and cursor:text contexts on purpose —
+   a leaf glyph over a text caret would make typing harder to read.
+   ========================================================= */
+html, body{
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34' viewBox='0 0 34 34'%3E%3Cpath d='M 24.28 28.06 C 29.01 23.48 28.63 15.83 23.77 11.38 C 17.07 5.24 11.15 8.60 4.49 1.82 C 4.18 1.50 3.63 1.67 3.56 2.12 c -1.39 9.59 -2.06 18.87 4.89 25.82 C 12.81 32.30 19.86 32.34 24.28 28.06 z' fill='%235C8B44' stroke='white' stroke-width='0.6' stroke-linejoin='round'/%3E%3Cpath d='M 10.07 15.92 c -0.13 -0.25 0.21 -0.48 0.40 -0.27 c 1.37 1.50 2.82 2.85 4.41 4.00 c 1.98 1.46 4.16 2.59 6.45 3.40 c 2.30 0.82 4.71 1.33 7.17 1.58 c 1.07 0.12 2.16 0.18 3.25 0.21 c 0.68 0.02 0.76 1.02 0.08 1.13 c -1.12 0.18 -2.26 0.29 -3.40 0.31 c -2.63 0.04 -5.30 -0.36 -7.81 -1.26 c -2.51 -0.89 -4.86 -2.29 -6.80 -4.11 C 12.28 19.46 11.00 17.77 10.07 15.92 z' fill='%231E3323'/%3E%3C/svg%3E") 4 2, auto;
+}
+
+a, button, .btn, .nav-toggle, .to-top, .faq-q, .option-card,
+[data-tab-btn], [role="button"], select, .card a, a.card{
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34' viewBox='0 0 34 34'%3E%3Cpath d='M 24.28 28.06 C 29.01 23.48 28.63 15.83 23.77 11.38 C 17.07 5.24 11.15 8.60 4.49 1.82 C 4.18 1.50 3.63 1.67 3.56 2.12 c -1.39 9.59 -2.06 18.87 4.89 25.82 C 12.81 32.30 19.86 32.34 24.28 28.06 z' fill='%23E8A93C' stroke='%231E3323' stroke-width='0.6' stroke-linejoin='round'/%3E%3Cpath d='M 10.07 15.92 c -0.13 -0.25 0.21 -0.48 0.40 -0.27 c 1.37 1.50 2.82 2.85 4.41 4.00 c 1.98 1.46 4.16 2.59 6.45 3.40 c 2.30 0.82 4.71 1.33 7.17 1.58 c 1.07 0.12 2.16 0.18 3.25 0.21 c 0.68 0.02 0.76 1.02 0.08 1.13 c -1.12 0.18 -2.26 0.29 -3.40 0.31 c -2.63 0.04 -5.30 -0.36 -7.81 -1.26 c -2.51 -0.89 -4.86 -2.29 -6.80 -4.11 C 12.28 19.46 11.00 17.77 10.07 15.92 z' fill='%231E3323'/%3E%3C/svg%3E") 4 2, pointer;
+}
+
+input, textarea{ cursor: text; }
+input[type="radio"], input[type="checkbox"], input[type="file"], input[type="date"]{ cursor: pointer; }
+
+hr.divider{
+  border: none;
+  height: 1px;
+  background: var(--line);
+  margin-block: clamp(2rem, 5vw, 3.5rem);
+}
